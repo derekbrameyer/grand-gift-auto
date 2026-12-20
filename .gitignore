@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+data/
+shots/
+.claude/settings.local.json
+
+# Pricedown is not ours to ship. Add your own copy from the setup screen (it goes to data/fonts/).
+assets/fonts/Pricedown*
+dist/

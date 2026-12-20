@@ -1,0 +1,34 @@
+/* Color tokens */
+:root {
+  --gold: #ffc94a;
+  --pink: #ff4f9a;
+  --red: #ff5a5a;
+  --green: #5fd37a;
+  --ice: #9fdcff;
+  --text: #e8ecf2;
+  --muted: #8b93a7;
+  --bar-bg: rgba(26, 30, 42, 0.78);
+  --panel: rgba(22, 26, 36, 0.95);
+  --banner: rgba(28, 32, 44, 0.93);
+  --phone-body: #05060d;
+  --phone-screen: #10131c;
+  --phone-bezel: #3a3f5c;
+  --phone-ring: #151a2c;
+  --wiped: #555c6b;
+  --wiped-glyph: #c9ced8;
+
+  --g-mall-santas: #e0393e;
+  --g-gingerbread-mafia: #c9732c;
+  --g-rain-deer: #2aa7e0;
+  --g-green-meanies: #a6cc1f;
+  --g-elves-angels: #178f4f;
+
+  --f-pricedown: 'Pricedown', 'Anton', sans-serif;
+  --f-anton: 'Anton', sans-serif;
+  --f-kaushan: 'Kaushan Script', cursive;
+  --f-barlow: 'Barlow Semi Condensed', sans-serif;
+  --f-inter: 'Inter', system-ui, sans-serif;
+  --f-emoji: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+
+  --ease-in: cubic-bezier(.2, .8, .2, 1);
+}

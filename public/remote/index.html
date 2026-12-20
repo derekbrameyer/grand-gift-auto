@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#10131c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>GGA6 Remote</title>
+<link rel="stylesheet" href="/shared/fonts.css">
+<link rel="stylesheet" href="/shared/tokens.css">
+<link rel="stylesheet" href="/remote/remote.css">
+</head>
+<body>
+<div id="app">
+  <header id="hd">
+    <div class="hd-l"><b id="hd-title">GGA6</b><span id="hd-sub"></span></div>
+    <div class="hd-r">
+      <span id="conn" class="dot" title="Connection"></span>
+      <button id="skip" class="ib" aria-label="Skip the current moment on the TV">SKIP ▸</button>
+    </div>
+  </header>
+  <main id="main"></main>
+  <nav id="tabs"></nav>
+</div>
+<div id="sheet" class="hidden"><div class="sh-bg"></div><div class="sh-panel"></div></div>
+<div id="toast"></div>
+<script type="module" src="/remote/remote.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Left out of GitHub's "Download ZIP" and of release zips: the website and build tooling.
+docs/ export-ignore
+RULES.md export-ignore
+tools/ export-ignore
+.github/ export-ignore
+.gitattributes export-ignore

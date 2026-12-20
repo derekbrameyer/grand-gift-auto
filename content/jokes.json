@@ -1,0 +1,1637 @@
+{
+  "senders": {
+    "Mrs. Claus": "#ff4f9a",
+    "Nick": "#ffc94a",
+    "Mall Santas": "#ff6b6f",
+    "Gingerbread Mafia": "#e08a45",
+    "Rain-deer": "#4cc0f0",
+    "Green Meanies": "#a6cc1f",
+    "Elves Angels": "#3fbf7a"
+  },
+  "lines": {
+    "lobby.join": [
+      {
+        "from": "{gang}",
+        "text": "another one. cute."
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "Welcome {player}. Bring snacks, not opinions."
+      },
+      {
+        "from": "Nick",
+        "text": "{player} is in. The elves are already nervous."
+      },
+      {
+        "from": "Mall Santas",
+        "text": "{player} looks like someone who'd fight in a food court."
+      },
+      {
+        "from": "Elves Angels",
+        "text": "{player} rides with us or against us. pick."
+      }
+    ],
+    "lobby.idle": [
+      {
+        "from": "Green Meanies",
+        "text": "cute. you will never find them"
+      },
+      {
+        "from": "Mall Santas",
+        "text": "we hold the food court. come at us"
+      },
+      {
+        "from": "Gingerbread Mafia",
+        "text": "not my gumdrop buttons"
+      },
+      {
+        "from": "Rain-deer",
+        "text": "making it rain-deer in here tonight"
+      },
+      {
+        "from": "Elves Angels",
+        "text": "engines warm. bells ready."
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "Nick, did you leave the sleigh running again?"
+      },
+      {
+        "from": "Nick",
+        "text": "I got in some trouble with the elves. They're not in the giving spirit this year."
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "Reminder: opening is permanent. So is my memory."
+      },
+      {
+        "from": "Gingerbread Mafia",
+        "text": "ICE is parked outside the bakery again"
+      }
+    ],
+    "card.first": [
+      {
+        "text": "First pick. No pressure. Everyone's watching."
+      },
+      {
+        "text": "Leads the raid. Also gets the last swap."
+      },
+      {
+        "text": "Somebody has to go first."
+      }
+    ],
+    "card.turn": [
+      {
+        "text": "Raid a stash house or rob a friend."
+      },
+      {
+        "text": "The map is yours. Choose violence or wrapping paper."
+      },
+      {
+        "text": "Clock's ticking."
+      },
+      {
+        "text": "Naughty Level rising."
+      },
+      {
+        "text": "Pick wisely. Or don't."
+      }
+    ],
+    "card.robbed": [
+      {
+        "text": "Just got robbed. Picking again."
+      },
+      {
+        "text": "Hands empty. Heart full of revenge."
+      },
+      {
+        "text": "Back on the clock after a heist."
+      },
+      {
+        "text": "Lost it already. Next."
+      }
+    ],
+    "card.final": [
+      {
+        "text": "One last swap. Make it count."
+      },
+      {
+        "text": "Final move. The whole room is nervous."
+      }
+    ],
+    "raid.random": [
+      {
+        "from": "Nick",
+        "text": "The app chose violence."
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "Random? Brave."
+      },
+      {
+        "from": "{gang}",
+        "text": "who leaked our address"
+      }
+    ],
+    "open": [
+      {
+        "from": "{gang}",
+        "text": "that was OUR {gift}"
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "{player} secured {gift}. Very festive."
+      },
+      {
+        "from": "Nick",
+        "text": "A {gift}? I'd steal that."
+      },
+      {
+        "from": "{gang}",
+        "text": "you'll regret this, {player}"
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "Another stash house down. Keep going, team."
+      },
+      {
+        "from": "Nick",
+        "text": "{stash} is clear. Who's next?"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} said \"I'm just gonna pick\" and got {gift}! Icon behavior! 💅",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} unwrapped {gift} and it's lowkey fire! 🔥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 Plot twist! {player} found {gift} under the tree! That's valid! ✨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} chose chaos and opened {gift}! Respect! 🙏",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 NOT {player} casually grabbing {gift} like it's nothing! 😤",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} really said \"I'll take my chances\" and got {gift}! 🎲",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {gift}?? {player} is eating with that choice! 🍽️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 MYSTERY BOX ACTIVATED! {player} unwrapped {gift}! Let's see how this plays out! 📦",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} went with their gut and got {gift}! Trust the process! 🎯",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 NEW GIFT ALERT! {player} is now the proud owner of {gift}! 🚨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} took the road less traveled and grabbed {gift}! Pioneer energy! 🧭",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 The universe said \"{gift}\" and {player} said \"bet\"! 🌟",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} manifested {gift} into existence! The power! ⚡",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 FRESH OUT THE WRAPPER! {player} got {gift}! Brand new vibes! ✨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} avoided the drama and picked {gift}! Peace was chosen! ☮️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 RISK TAKER! {player} went for the mystery and got {gift}! Bold move! 💪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} said \"new gift new me\" and grabbed {gift}! Fresh start energy! 🌅",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 The gift gods blessed {player} with {gift}! Divine intervention! 🙏",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} really pulled {gift} out of thin air! Magic moment! 🪄",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 NO DRAMA, JUST {gift}! {player} took the peaceful route! 🕊️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} channeled main character energy and got {gift}! ICONIC! 🎬",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 THE REVEAL! {player} unwrapped {gift}! What a moment! 🎭",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} trusted the process and received {gift}! Faith restored! 🙌",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 SURPRISE! {player} got {gift}! The excitement! The suspense! 🎊",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} said \"yolo\" and grabbed {gift}! Living in the moment! ⏰",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 Fresh gift energy! {player} claimed {gift}! Nobody's touched it! 🆕",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} went independent mode and got {gift}! Self-made! 💼",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 The algorithm chose {gift} for {player}! Perfect match! 🤖",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎁 {player} took a leap of faith and landed on {gift}! Calculated risk! 🎪",
+        "src": "2025"
+      }
+    ],
+    "steal": [
+      {
+        "from": "Mrs. Claus",
+        "text": "{thief} just took {gift} from {victim}. Bold."
+      },
+      {
+        "from": "Nick",
+        "text": "{victim}, I'm so sorry. Not sorry."
+      },
+      {
+        "from": "{gang}",
+        "text": "respect, {thief}"
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "{victim}, you have to pick again. Don't cry on the map."
+      },
+      {
+        "from": "Nick",
+        "text": "That {gift} has seen things."
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "Steal #{n} on {gift}. Getting hot."
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ YOINK! {thief} just SNATCHED {gift} from {victim}! Caught in 4K! 📸",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} really said \"that's mine now\" and took {gift} from {victim}! The audacity! 💀",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ STOP IT! {thief} is stealing {gift} from {victim}! This is UNREAL! 😱",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} chose violence and grabbed {gift} from {victim}! No chill! 🥶",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {victim} just got ROBBED by {thief} for {gift}! Jail time! ⛓️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} is absolutely UNHINGED stealing {gift} from {victim}! 🤯",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ The heist is ON! {thief} swiped {gift} from {victim}! 🦹",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} woke up and chose THEFT! {victim} lost {gift}! 💸",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ GRAND THEFT GIFT! {thief} took {gift} from {victim}! SAVAGE! 🔥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} said \"I'll take that\" and DID! {victim} lost {gift}! BRUTAL! 😤",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ THE AUDACITY! {thief} really just stole {gift} from {victim}! CHAOS! 🌪️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} activated thief mode and grabbed {gift} from {victim}! NO REMORSE! 😈",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {victim} didn't see it coming! {thief} took {gift}! SNEAK ATTACK! 🥷",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} pulled a heist on {victim} for {gift}! CRIMINAL BEHAVIOR! 🚔",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ THE STEAL OF THE CENTURY! {thief} got {gift} from {victim}! LEGENDARY! 👑",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} said \"mine now\" and took {gift} from {victim}! RUTHLESS! ❄️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ NOT {thief} robbing {victim} in broad daylight for {gift}! UNBELIEVABLE! ☀️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} is playing for KEEPS! Stole {gift} from {victim}! DANGEROUS! ⚠️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {victim} is SHOOK! {thief} just took {gift}! THE BETRAYAL! 💔",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ BANDIT ALERT! {thief} snatched {gift} from {victim}! CALL THE COPS! 🚨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} woke up in BEAST MODE and stole {gift} from {victim}! FERAL! 🦁",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} channeled their inner villain and took {gift} from {victim}! CINEMA! 🎬",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ THE ROBBERY IS COMPLETE! {thief} got {gift} from {victim}! ICONIC! 💎",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} didn't hesitate! Took {gift} from {victim}! ZERO MERCY! 🎯",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ HIGHWAY ROBBERY! {thief} stole {gift} from {victim}! THIS IS MADNESS! 😵",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} pulled up and SNATCHED {gift} from {victim}! BOLD MOVES! 💪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {victim} got FINESSED by {thief} for {gift}! THE DISRESPECT! 👊",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} really took {gift} and RAN! {victim} is DEVASTATED! 💨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ THE STEAL IS OFFICIAL! {thief} grabbed {gift} from {victim}! NOBODY IS SAFE! 🔓",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} went for it and took {gift} from {victim}! RISK TAKER! 🎲",
+        "src": "2025"
+      }
+    ],
+    "steal.lock": [
+      {
+        "from": "Mrs. Claus",
+        "text": "That's locked. {thief} keeps {gift}. Case closed."
+      },
+      {
+        "from": "Nick",
+        "text": "Three steals. {thief} retires with {gift}."
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "Lock it up. Nobody touches {gift} now."
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} is officially LOCKED! No more stealing fr fr! 🙅",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 That's it! {gift} can finally rest! It's been through enough! 😮‍💨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} said \"I'm done\" and locked itself! Period! 💅",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 LOCKED IN! {gift} is safe now! Touch grass if you wanted it! 🌱",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} has achieved inner peace! No more drama! 🧘",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 And with that, {gift} enters witness protection! 🛡️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} has left the chat! PERMANENTLY LOCKED! 🚪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 LOCK IT UP! {gift} is untouchable now! Game over for that one! 🔐",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} really said \"no more\" and LOCKED! Respect the boundary! 🛑",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 That's a wrap on {gift}! It's locked and loaded! No takebacks! 🎬",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} hit the lock button! It's giving SECURITY! 💪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 LOCKED STATUS ACHIEVED! {gift} is officially retired! 🏖️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} has been through the TRENCHES and is now locked! F in chat! 😔",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 The saga of {gift} has ended! LOCKED for good! What a journey! 🗺️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} entered permanent safe mode! No more heists! 🦺",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 IMMUNITY ACTIVATED! {gift} cannot be touched! It's over! ⚡",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} really survived the chaos and got locked! LEGEND BEHAVIOR! 👑",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 That's it, that's all! {gift} is LOCKED and loving it! 😌",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} has ascended to locked status! Nobody can touch this! 🙏",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 LOCKED LOCKED LOCKED! {gift} is finally free from the drama! ✨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} survived the gauntlet and earned the LOCK! Respect! 🫡",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 And just like that, {gift} is UNTOUCHABLE! Lock city! 🏙️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} really put in the work and got LOCKED! W gift! 🏆",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 The {thief} and {gift} chapter is CLOSED! Locked and archived! 📚",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} has reached enlightenment! PERMANENTLY LOCKED! 🕊️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 It's giving SECURITY SYSTEM vibes! {gift} is LOCKED! 🚨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔒 {gift} graduated to lock status! Nobody's touching it now! 🎓",
+        "src": "2025"
+      }
+    ],
+    "wiped": [
+      {
+        "from": "Mrs. Claus",
+        "text": "The {gang} are wiped out. Who's next?"
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "Bye bye, {gang}."
+      },
+      {
+        "from": "Nick",
+        "text": "{gang} out. Yuletida is getting quieter."
+      }
+    ],
+    "deciding.slow": [
+      {
+        "from": "Mrs. Claus",
+        "text": "Any year now, {player}."
+      },
+      {
+        "from": "Nick",
+        "text": "{player} is doing math. Let them cook."
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "The gifts aren't getting any younger."
+      }
+    ],
+    "kept": [
+      {
+        "text": "{player} keeps {gift}"
+      },
+      {
+        "text": "{player} stands by {gift}"
+      }
+    ],
+    "swapped": [
+      {
+        "from": "Mrs. Claus",
+        "text": "{thief} pulled the final swap on {victim}. Iconic."
+      },
+      {
+        "from": "Nick",
+        "text": "{victim} never saw it coming."
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} said \"let's trade\" and swapped {gift1} for {player2}'s {gift2}! Big moves! 🔥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 THE SWAP! {player1} and {player2} exchanged gifts! It's giving drama! 🎭",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} really pulled the uno reverse and swapped for {gift2}! Iconic! 🔄",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} traded {gift1} for {gift2}! The negotiator! 🤝",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 Plot twist ending! {player1} swapped with {player2}! 🌪️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} activated trade mode and swapped for {gift2}! 200 IQ play! 🧠",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 THE SWITCHEROO! {player1} and {player2} pulled a fast one! Respect! 🙏",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} said \"I'll take that\" and swapped {gift1} for {gift2}! BUSINESS MOVE! 💼",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 Wait for it... {player1} just swapped with {player2}! THE PLOT THICKENS! 📖",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} really looked at {gift2} and said \"I need that\" and swapped! MANIFESTING WORKS! ✨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 THE FINAL SWAP HEARD ROUND THE WORLD! {player1} and {player2} made the trade! 🌍",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} channeled their inner trader and got {gift2} from {player2}! STONKS! 📈",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 NOT {player1} casually swapping {gift1} for {gift2}! The strategy! 🎯",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} said \"deal\" and swapped with {player2}! Both sides won! 🏆",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 TRADE OFFER ACCEPTED! {player1} gets {gift2}, {player2} gets {gift1}! Fair trade! ⚖️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} really pulled a switcheroo on {player2}! Both walked away satisfied! 😌",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 THE NEGOTIATION OF THE CENTURY! {player1} and {player2} sealed the deal! 🤝",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} looked at {player2} and said \"swap?\" and it HAPPENED! Mutual respect! 🫱🏼‍🫲🏽",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 The trader has ENTERED! {player1} swapped for {gift2}! That's business, baby! 💰",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} really said \"let me get that\" and traded for {gift2}! SMOOTH OPERATOR! 🕶️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 SWAP CENTRAL! {player1} and {player2} made it happen! Everyone wins! 🎉",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} activated their final form and swapped for {gift2}! CALCULATED! 🎲",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 THE SWAP NOBODY SAW COMING! {player1} and {player2}! Plot twist alert! 🚨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} really looked at {gift1} and said \"not it\" then swapped for {gift2}! VALID! ✅",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 {player1} used their final turn wisely and swapped with {player2}! BRAIN MOVE! 🎓",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🔄 And just like that, {player1} and {player2} pulled the swap! It's giving partnership! 🤝",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ ONE LAST HEIST! {thief} stole {gift} from {victim} in the final turn! CINEMA! 🎬",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} said \"not done yet\" and snatched {gift} from {victim}! LEGENDARY! 👑",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ THE FINAL STEAL! {thief} took {gift} from {victim}! Absolute madness! 🤯",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} went out with a BANG and stole {gift} from {victim}! 💥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ The audacity! {thief} steals {gift} from {victim} in the FINAL TURN! 😤",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} really saved the best for last! Snatched {gift} from {victim}! NO MERCY! 🥶",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ ENDGAME ENERGY! {thief} took {gift} from {victim}! That's how you close a show! 🎭",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} said \"one more for the road\" and stole {gift} from {victim}! ICONIC BEHAVIOR! 💅",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ THE FINAL BOSS MOVE! {thief} took {gift} from {victim}! They understood the assignment! 📝",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} dropped the mic and took {gift} from {victim}! What a way to end it! 🎤",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ PLOT TWIST OF THE CENTURY! {thief} snagged {gift} from {victim} at the buzzer! ⏰",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {victim} really thought they were safe... {thief} said SIKE and took {gift}! 😈",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ The villainy! {thief} just did a final heist on {victim} for {gift}! PURE CHAOS! 🌪️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} activated their trap card and stole {gift} from {victim}! Yu-Gi-Oh energy! 🃏",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ NOT {thief} pulling the rug at the last second! {victim} lost {gift}! DEVASTATING! 💔",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} chose violence ONE MORE TIME and grabbed {gift} from {victim}! UNREAL! 🔥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ THE ULTIMATE VILLAIN ARC! {thief} takes {gift} from {victim} in the CLUTCH! 🦹",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} said \"I'm taking this\" and grabbed {gift} from {victim}! FINAL CURTAIN! 🎪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {victim} got hit with the FINAL YEET! {thief} took {gift}! That's COLD! 🧊",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} really went out with a BANG! Stole {gift} from {victim}! STANDING OVATION! 👏",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ LAST SECOND STEAL! {thief} robbed {victim} of {gift}! The DRAMA! The SUSPENSE! 🎬",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} locked in and took {gift} from {victim} in the FINALE! PEAK ENTERTAINMENT! 📺",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} activated beast mode and stole {gift} from {victim}! What a CLOSER! 🔐",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ THE GRAND FINALE STEAL! {thief} took {gift} from {victim}! Chef's kiss! 👨‍🍳💋",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⚡ {thief} really said \"not on my watch\" and took {gift} from {victim}! GAME OVER! 🎮",
+        "src": "2025"
+      }
+    ],
+    "undo": [
+      {
+        "from": "Nick",
+        "text": "We're going to pretend that didn't happen."
+      },
+      {
+        "from": "Mrs. Claus",
+        "text": "Rewind. Nobody saw anything."
+      }
+    ],
+    "game.start": [
+      {
+        "from": "{any}",
+        "text": "🎄 The White Elephant chaos is about to POP OFF! No cap! 🔥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Y'all ready for this? The gift exchange is about to be UNHINGED! 💀",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 It's giving holiday chaos energy and we are HERE for it! ✨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Let the games begin! This is gonna be legendary! 👑",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The vibes are about to be IMMACULATE! Let's get it! 🎁",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 BUCKLE UP! This White Elephant is about to get WILD! 🎢",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The energy in here is ELECTRIC! Let the chaos commence! ⚡",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 It's giving PURE CHAOS and we're living for it! Let's GO! 🌪️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Everyone's about to show OUT! This is gonna be CINEMA! 🎬",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The gift games are STARTING! May the odds be ever in your favor! 🍀",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Time to unwrap some DRAMA! This is about to be iconic! 🎭",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The White Elephant has entered the chat! Things are about to get SPICY! 🌶️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 NO RULES, JUST VIBES! Actually yes rules but CHAOS VIBES! 💫",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Y'all came to play! The competition starts NOW! Game faces ON! 😤",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The heist begins! Protect your gifts! TRUST NOBODY! 🕵️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 It's giving holiday MAYHEM and we are SO ready! LFG! 🚀",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The stage is set! The gifts are wrapped! Let the CHAOS unfold! 🎪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Everyone's main character energy is ACTIVATED! Show time! ⭐",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 This White Elephant is about to be BUSSIN! Everyone ready?? 🎯",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The gift exchange of LEGENDS begins NOW! Make it COUNT! 👊",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Time to find out who's really about that life! Let's GOOO! 💪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The chaos machine is ACTIVATED! Brace yourselves! 🤖",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Everyone's villain arc starts NOW! Choose chaos! 😈",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The game that will be told for GENERATIONS begins! 📖",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 It's giving ABSOLUTE MADNESS! And we wouldn't have it any other way! 🎉",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The energy is IMMACULATE! This is gonna be one for the books! 📚",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 May the best strategist win! Actually, may the luckiest win! Actually, CHAOS! 🎲",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} brave souls have entered the chat... this is gonna be good! 👀",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} players are locked in for this absolute cinema! 🍿",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 We got {count} contestants ready to risk it all! Let's gooo! 🚀",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} people showed up to the function! The energy is ELECTRIC! ⚡",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 With {count} players, this is about to be CHAOTIC! 🌪️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} COMPETITORS IN THE BUILDING! The vibes are immaculate! ✨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 We assembled {count} gift warriors! May the best strategist win! ⚔️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} players entered the arena! HUNGER GAMES MODE ACTIVATED! 🎯",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 The roster is SET with {count} players! This is gonna be LEGENDARY! 📜",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} main characters showed up! Someone's about to eat! 🍽️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 With {count} in the mix, this is giving REALITY TV! 📺",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} players ready to steal, swap, and scheme! RESPECT! 🎭",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 We got a solid {count} ready to pop off! The hype is REAL! 💎",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} players locked and loaded! This party is about to HIT! 🎉",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 THE CAST IS COMPLETE! {count} players! Oscar-worthy performances incoming! 🏆",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} people said \"I'm ready for the drama\" and showed UP! 👑",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 With {count} competitors, someone's villain arc starts TODAY! 😈",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} gift enthusiasts in the building! This is PEAK entertainment! 🎪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 We got {count} players and the ENERGY is unmatched! LFG! 🔥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} contestants ready for absolute CHAOS! We love to see it! 💪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 The lineup is STACKED with {count} players! This hits different! 💫",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} players assembled like the Avengers! ENDGAME VIBES! 🦸",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 With {count} in the game, someone's about to become a LEGEND! 🌟",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} people chose violence today! And we're here for it! 💥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 THE SQUAD IS {count} DEEP! This is gonna be one for the books! 📖",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {count} players entered the lobby! Everyone's ready to COMPETE! 🎮",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 We got {count} gift grabbers ready to RISK IT ALL! No cap! 🎲",
+        "src": "2025"
+      }
+    ],
+    "turn": [
+      {
+        "from": "{any}",
+        "text": "🎅 The algorithm has chosen {player}! Main character moment! ✨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} is up! They better not fumble this! 👑",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 It's {player}'s villain arc! What will they do?? 😈",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} has entered the arena! Everyone hold your gifts! 🛡️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 All eyes on {player}! The pressure is ON! 👀",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player}'s time to shine! Don't choke! 💎",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 THE SPOTLIGHT HITS {player}! What's the move?? 🎬",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} rolled up to their turn! Everyone's watching! 📺",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 IT'S {player}'S WORLD and we're just living in it! 🌍",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} activated! What chaos will they choose?? 🎭",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 THE TURN BELONGS TO {player}! Make it count! ⏰",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} is in the hot seat! No pressure though! 🔥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 ATTENTION! {player} is about to do something! Stay tuned! 📻",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} has the floor! Everyone's on edge! 🎪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 The universe said \"{player}'s turn\" and here we are! 🌟",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} enters with main character energy! What's the play?? 💫",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 IT'S {player} TIME! Everyone grab your gifts tight! 🤲",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} is up and the vibes are TENSE! What will happen?? 😬",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 THE MOMENT OF TRUTH! {player} makes their move! 🎯",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} stepped into the spotlight! ICON BEHAVIOR! 💅",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 Everyone look at {player}! They're about to SERVE! 🍽️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player}'s turn has arrived! The plot thickens! 📖",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 THE STAGE IS SET FOR {player}! What's it gonna be?? 🎤",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} is LOCKED IN! Everyone brace yourselves! 🔐",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} walked up like they own the place! CONFIDENCE! 😤",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 IT'S GIVING {player} and we're HERE for it! ✨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 The turn wheel landed on {player}! Destiny! 🎡",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎅 {player} is about to shake things UP! Watch closely! 👁️",
+        "src": "2025"
+      }
+    ],
+    "final.start": [
+      {
+        "from": "{any}",
+        "text": "⭐ FINAL TURN ENERGY! {player} has the power! What will they do?? 🤔",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ It's giving main character finale vibes! {player} is up! 🎬",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ THE MOMENT WE'VE ALL BEEN WAITING FOR! {player}'s final move! 👀",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} has one last chance to pop off! No pressure! 💎",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ The endgame approaches! {player} holds all the cards! 🃏",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} gets the FINAL SAY! This is CINEMA! 🎭",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ ALL EYES ON {player}! The finale is HERE! This could be legendary! 🌟",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} walked in and the beat dropped! FINAL TURN activated! 🎵",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ The spotlight is on {player}! How will this story end?? 📖",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} has reached the final level! Boss music starts playing! 🎮",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ EVERYONE STOP! {player} is making their final move! HISTORIC MOMENT! 📸",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} really said \"save the best for last\"! What's the play?? 🎯",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ The prophecy foretold this moment! {player} has the final turn! 🔮",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} entered the chat with FINAL TURN PRIVILEGES! What's it gonna be?? 🎪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ The credits are about to roll and {player} is up! Make it count! 🎬",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} is in the driver's seat for the grand finale! BUCKLE UP! 🏎️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ NOT {player} having the power to end this whole thing! Choose wisely! 🔥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ The stage is set, the audience is watching, {player} is up! 🎤",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} has unlocked FINAL TURN MODE! Everyone hold your breath! 😤",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ This is {player}'s villain origin story! What chaos will ensue?? 🦹",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} got the golden buzzer! FINAL TURN is theirs! What's the move?? 🌟",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ The universe has aligned for {player}'s final turn! Destiny awaits! ✨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} rolled a nat 20 for initiative! FINAL TURN begins! 🎲",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ Everything has led to this! {player} makes the FINAL CALL! 📞",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} looked at the board and said \"my turn\"! The finale we deserve! 👑",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ The season finale energy is STRONG! {player} is closing this out! 📺",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "⭐ {player} has entered god mode! FINAL TURN activated! The power! ⚡",
+        "src": "2025"
+      }
+    ],
+    "recap": [
+      {
+        "from": "{any}",
+        "text": "🎄 And that's a wrap! Y'all ATE and left NO CRUMBS! 🍽️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Game over! Everyone walked away with W's tonight! No cap! 🏆",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 That was BUSSIN! See you next year! 😤✨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The vibes were immaculate! Until next time! 💯",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 What a ride! That was absolutely UNHINGED! 🎢",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 And scene! That was peak entertainment! 🎬",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 THE CURTAIN FALLS! Everyone understood the assignment! Standing ovation! 👏",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 What a legendary game! Y'all really did THAT! No notes! 📝",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 That's how you close a show! Everyone ate! Round of applause! 🎭",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The credits are rolling! That was CINEMA! See y'all next season! 🎥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 PERIODT! That was perfection! Chef's kiss all around! 👨‍🍳💋",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 What did we just witness?? That was ICONIC behavior! 💅",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The energy was UNMATCHED! Y'all brought the HEAT! 🔥",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 That's a wrap on this absolute MASTERPIECE! Encore! Encore! 🎪",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Everyone came, everyone served, everyone ATE! No crumbs found! 🍴",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The way y'all UNDERSTOOD THE ASSIGNMENT! *Chef's kiss* 💋",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 That was giving EVERYTHING! Absolute perfection! ✨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The drama! The suspense! The VIBES! That was ART! 🎨",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 What a JOURNEY! Everyone's a main character tonight! 🌟",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Game ended but the memories are FOREVER! That was ELITE! 👑",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The way this game absolutely DELIVERED! No skips! 🎵",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Everyone really said \"I'm here to COMPETE\" and DID! Respect! 🫡",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 That finale hit DIFFERENT! See you next year for more chaos! 🌪️",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The bar has been SET! That was LEGENDARY status! 📊",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 Everyone brought their A-game! The talent! The execution! FLAWLESS! 💎",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 What a show! What a SPECTACLE! That was pure MAGIC! 🪄",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 And that's game! Everyone leveled up tonight! GG! 🎮",
+        "src": "2025"
+      },
+      {
+        "from": "{any}",
+        "text": "🎄 The way y'all ATE THIS UP! Not a single crumb left! Chef approved! 👨‍🍳",
+        "src": "2025"
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grand Gift Auto 6: a White Elephant party game for your TV</title>
+<meta name="claude:search" content="Landing page for a free White Elephant gift swap host app with a crime-game parody look. Shows screenshots of the TV map and phone remote, how the game plays, download-and-double-click install steps for Windows, Mac and Linux, an FAQ and a BUCK ME tip jar styled like an in-game payment app.">
+<meta name="description" content="A free, open-source White Elephant host app. The TV becomes a crime-game map of stolen gifts, and your phone is the remote. Steals, locks, jokes and a recap, all tracked for you.">
+<meta property="og:title" content="Grand Gift Auto 6: White Elephant, but it's an open-world crime game">
+<meta property="og:description" content="Free host app for your gift swap. Big map on the TV, phone as the remote, steals and locks tracked for you.">
+<meta property="og:url" content="https://grandgiftauto.io/">
+<meta property="og:image" content="https://grandgiftauto.io/img/og.jpg">
+<link rel="canonical" href="https://grandgiftauto.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  ============================================================
+  EDIT HERE: your links. Everything else on the page reads these.
+  BUCK ME buttons: fill in the links you want, leave the rest as "".
+  ============================================================
+-->
+<script>
+window.SITE = {
+  repo: 'https://github.com/derekbrameyer/grand-gift-auto',
+  branch: 'main',
+  release: 'releases/latest/download',   // zips built by .github/workflows/release.yml
+  tips: {
+    venmo:  '',
+    cashapp:'',
+    kofi:   'https://ko-fi.com/derekbrameyer',
+    github: '',
+  },
+};
+</script>
+
+<header class="nav">
+  <a class="nav-logo" href="#top"><img src="img/icon.png" alt=""> GGA6</a>
+  <nav>
+    <a href="#how">How it plays</a>
+    <a href="#install">Install</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn btn-sm btn-buck" href="#tip">Buck me</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-bg" style="background-image:url(img/map.webp)"></div>
+  <div class="hero-inner">
+    <img class="hero-logo" src="img/logo.webp" alt="Grand Gift Auto VI: Giftmaxxing Edition" width="520">
+    <div class="hero-copy">
+      <p class="kicker">A free White Elephant app</p>
+      <h1>Your gift swap, but it's an open-world crime game.</h1>
+      <p class="lede">The TV displays a city map where rival gangs are sitting on everyone's gifts. Your crew's job is to reclaim Yuletida by raiding their stash houses and stealing from one another on the way. The host has an easy time running everything from their phone.</p>
+      <div class="cta">
+        <a class="btn btn-yellow" href="#install">Download (free)</a>
+        <a class="btn btn-ghost js-repo" href="#">Open source on GitHub</a>
+      </div>
+      <p class="fine">Windows, Mac or Linux laptop + any TV + your phone. Nothing to install, no account, no internet needed on the night.</p>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <figure><img src="img/raid.webp" alt="A stash house targeted on the map" loading="lazy"></figure>
+  <figure><img src="img/turn.webp" alt="Name card announcing whose turn it is" loading="lazy"></figure>
+  <figure><img src="img/wiped.webp" alt="A gang wiped out of the city" loading="lazy"></figure>
+</section>
+
+<section id="how" class="wrap">
+  <p class="kicker">How it plays</p>
+  <h2>Every gift is a stash house. Every turn is a heist.</h2>
+
+  <div class="steps">
+    <article>
+      <span class="num">1</span>
+      <h3>Build your crew</h3>
+      <p>The host adds people to a lobby before the game starts. Gifts pop into the map as the crew is added.</p>
+      <img src="img/lobby.webp" alt="Lobby with the crew list on the phone" loading="lazy">
+    </article>
+    <article>
+      <span class="num">2</span>
+      <h3>Raid or steal</h3>
+      <p>Turns are randomized and kept secret. Your call whether to raid a stash house or steal from someone else.</p>
+      <img src="img/secured.webp" alt="STASH HOUSE SECURED banner" loading="lazy">
+    </article>
+    <article>
+      <span class="num">3</span>
+      <h3>Final swap and recap</h3>
+      <p>The first player gets one last swap, then a recap is displayed: who got what, and some fun superlatives.</p>
+      <img src="img/recap.webp" alt="Recap screen" loading="lazy">
+    </article>
+  </div>
+</section>
+
+<section class="phone-sec">
+  <div class="wrap two">
+    <div>
+      <p class="kicker">Your phone is the remote</p>
+      <h2>Scan the QR on the TV, enter the PIN, and you're the host.</h2>
+      <ul class="ticks">
+        <li>Tap a stash house on the mini map, type what the gift is, hit Reveal.</li>
+        <li>Display a list of gifts for easy viewing at any time.</li>
+        <li>Undo anything at any time, just in case you make a mistake.</li>
+        <li>Phone died? The laptop can do everything with a mouse and a few keys.</li>
+      </ul>
+    </div>
+    <div class="phones">
+      <img src="img/phone-raid.webp" alt="Phone remote: raid screen" loading="lazy">
+      <img src="img/phone-steal.webp" alt="Phone remote: steal list" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Meet the gangs</h2>
+  <div class="gangs">
+    <figure><img src="img/gang-mall-santas.webp" alt="" loading="lazy"><figcaption style="--c:#e0393e">Mall Santas</figcaption></figure>
+    <figure><img src="img/gang-gingerbread-mafia.webp" alt="" loading="lazy"><figcaption style="--c:#c9732c">Gingerbread Mafia</figcaption></figure>
+    <figure><img src="img/gang-rain-deer.webp" alt="" loading="lazy"><figcaption style="--c:#2aa7e0">Rain-deer</figcaption></figure>
+    <figure><img src="img/gang-green-meanies.webp" alt="" loading="lazy"><figcaption style="--c:#a6cc1f">Green Meanies</figcaption></figure>
+    <figure><img src="img/gang-elves-angels.webp" alt="" loading="lazy"><figcaption style="--c:#178f4f">Elves Angels</figcaption></figure>
+  </div>
+
+  <div class="features">
+    <div><h4>Rules you can tweak</h4><p>How many steals before a gift is locked, whether a gift can be re-stolen, and the optional final swap.</p></div>
+    <div><h4>Built for a big TV</h4><p>Draws at 1080p and scales cleanly to 4K.</p></div>
+    <div><h4>Survives party chaos</h4><p>Saves after every move. Wi-Fi blip, reload, laptop crash: start it again and you're exactly where you were.</p></div>
+    <div><h4>Make Yuletida yours</h4><p>Use the map editor to repaint gang turf, rename neighborhoods, and choose where gifts can spawn.</p></div>
+    <div><h4>Optional video clips</h4><p>Drop short MP4s in a folder and they play as cutscenes when a gift is stolen or a gang is wiped out.</p></div>
+    <div><h4>Replay the night</h4><p>Every game is saved. Replay the whole thing on the TV later, or share a recap page.</p></div>
+  </div>
+</section>
+
+<section id="install" class="install">
+  <div class="wrap">
+    <p class="kicker">Install</p>
+    <h2>Download, unzip, double-click.</h2>
+    <p class="sub">Nothing else to install. You need a laptop (Windows, Mac or Linux) hooked up to the TV, and a phone on the same Wi-Fi.</p>
+
+    <div class="tabs" role="tablist">
+      <button role="tab" data-os="win" aria-selected="true">Windows</button>
+      <button role="tab" data-os="mac" aria-selected="false">Mac</button>
+      <button role="tab" data-os="linux" aria-selected="false">Linux</button>
+    </div>
+
+    <ol class="install-steps" data-os="win">
+      <li><a class="btn btn-yellow" data-dl="windows" href="#">Download for Windows</a> <span class="size">about 36 MB</span></li>
+      <li>Right-click the zip, choose <b>Extract All</b>, and open the <b>GGA6</b> folder.</li>
+      <li>Double-click <code>Start GGA6 (Windows).bat</code>. If Windows says "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</li>
+      <li>A setup page opens in your browser. Move it to the TV and press <kbd>F11</kbd> for full screen.</li>
+    </ol>
+    <ol class="install-steps" data-os="mac" hidden>
+      <li><a class="btn btn-yellow" data-dl="mac-arm" href="#">Download for Mac (M1 or newer)</a> <a class="alt" data-dl="mac-intel" href="#">Older Intel Mac?</a></li>
+      <li>Double-click the zip to unzip it, and open the <b>GGA6</b> folder.</li>
+      <li>Double-click <code>Start GGA6 (Mac).command</code>. The first time, macOS blocks it because it isn't from the App Store: click <b>Done</b>, open <b>System Settings</b>, then <b>Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. After that, double-click just works.</li>
+      <li>A setup page opens in your browser. Move it to the TV and press <kbd>Ctrl</kbd> <kbd>⌘</kbd> <kbd>F</kbd> for full screen.</li>
+    </ol>
+    <ol class="install-steps" data-os="linux" hidden>
+      <li><a class="btn btn-yellow" data-dl="linux" href="#">Download for Linux (x64)</a>, unzip it and run <code>./start.sh</code>.</li>
+      <li>Or from source, with Node 20+ and git:
+        <pre><code class="js-clone">git clone https://github.com/…
+cd grand-gift-auto
+npm install
+npm start</code></pre></li>
+      <li>Open <code>http://localhost:3000/tv?host=1</code> and go full screen.</li>
+    </ol>
+
+    <div class="then">
+      <div>
+        <h3>The setup page does the rest</h3>
+        <p>Scan the QR code with your phone and enter the PIN. Your phone is now the remote.</p>
+        <div class="callout">
+          <b>Get the GTA-style font</b>
+          <p>We can't include Pricedown, but it's free for desktop use. Install it on the laptop, or drop the file on the setup page. <a href="https://www.dafont.com/pricedown.font" target="_blank" rel="noopener">It's on Dafont.</a></p>
+          <a class="btn btn-sm btn-yellow" href="https://www.dafont.com/pricedown.font" target="_blank" rel="noopener">Download Pricedown (free)</a>
+        </div>
+      </div>
+      <img src="img/setup.webp" alt="The first-run setup page with QR code, PIN and font upload" loading="lazy">
+    </div>
+
+    <details class="trouble">
+      <summary>Something not working?</summary>
+      <ul>
+        <li><b>Mac says the file "can't be opened" or "Apple could not verify" it:</b> open System Settings, then Privacy &amp; Security, scroll down and click <b>Open Anyway</b>. On older Macs you can also right-click the file and choose Open.</li>
+        <li><b>Phone can't load the QR link:</b> make sure it's on the same Wi-Fi as the laptop (not a guest network), and allow Node through the firewall if Windows asks.</li>
+        <li><b>Phone says "doesn't support a secure connection":</b> that's normal. The app runs on your home network, where there's no HTTPS. Tap <b>Continue to site</b>. Nothing leaves your Wi-Fi.</li>
+        <li><b>Lost the remote or the PIN:</b> press <kbd>S</kbd> on the laptop for the setup page, or <kbd>Q</kbd> for just the QR.</li>
+        <li><b>Made a mistake:</b> Undo on the phone, or <kbd>U</kbd> on the laptop. It goes all the way back.</li>
+        <li><b>Laptop crashed:</b> start the app again. It picks up exactly where you left off.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section class="wrap night">
+  <p class="kicker">On the night</p>
+  <h2>Laptop shortcuts, in case the phone dies</h2>
+  <div class="keys">
+    <div><kbd>Space</kbd> Skip the current animation</div>
+    <div><kbd>U</kbd> Undo the last move</div>
+    <div><kbd>R</kbd> Random raid</div>
+    <div><kbd>Q</kbd> Show the remote QR</div>
+    <div><kbd>E</kbd> Map editor (lobby only)</div>
+    <div><kbd>S</kbd> Setup page (shows the PIN)</div>
+    <div><kbd>Esc</kbd> Close popups</div>
+  </div>
+</section>
+
+<section id="faq" class="wrap faq">
+  <p class="kicker">FAQ</p>
+  <h2>Questions</h2>
+  <details open><summary>Is it really free?</summary><p>Yes, free and open source.</p></details>
+  <details open><summary>How many people can play?</summary><p>It was built and tested for 15 to 25 players. Smaller groups work fine too.</p></details>
+  <details open><summary>Why does the font look different from the screenshots?</summary><p>The screenshots use Pricedown, which we're not allowed to bundle. It's free for desktop use (<a href="https://www.dafont.com/pricedown.font" target="_blank" rel="noopener">get it on Dafont</a>): install it on the laptop or add it on the setup page (press <kbd>S</kbd>), and the banners switch over.</p></details>
+  <details open><summary>How do I update to a new version?</summary><p>Download the new zip and copy the <code>data</code> folder from your old GGA6 folder into the new one. That keeps your map, saved games and font.</p></details>
+  <details open><summary>Does it need the internet?</summary><p>Only to download it. On the night it runs entirely on your laptop and home Wi-Fi.</p></details>
+  <details open><summary>Do guests need to install anything?</summary><p>No. Only the host's phone connects. Everyone else just watches the TV.</p></details>
+  <details open><summary>Can I change the rules?</summary><p>Yes. Open the Options app on the remote before you start: how many steals lock a gift, whether a just-stolen gift is safe for the rest of the turn, and whether there's a final swap.</p></details>
+  <details open><summary>Do we have to type every gift?</summary><p>Just a few words as it's unwrapped ("fuzzy socks", "a waffle maker"). That's what lets the jokes and the recap name the gifts.</p></details>
+  <details open><summary>Can I add my own jokes or clips?</summary><p>Yes. The group-chat lines live in <code>content/jokes.json</code>, and video clips go in <code>assets/clips/</code>. The repo's README explains both.</p></details>
+</section>
+
+<section id="tip" class="tip">
+  <div class="wrap">
+    <div class="buck">
+      <div class="buck-head"><span class="buck-logo">BUCK<b>ME</b></span><span class="buck-tag">Send money to some random person who made your party better.</span></div>
+      <div class="buck-body">
+        <div class="buck-to"><span class="buck-av"><img src="img/icon.png" alt=""></span><div><b>Santa's Workshop</b><small>Developer of Grand Gift Auto 6</small></div></div>
+        <div class="buck-amts" role="group" aria-label="Suggested amounts"><span>$3</span><span class="on">$5</span><span>$10</span><span>$20</span></div>
+        <p class="buck-memo">Memo: "for the Green Meanies stash house raid"</p>
+        <div class="tip-buttons" id="tip-buttons"></div>
+      </div>
+    </div>
+    <p class="sub">This was a labor-of-love side project for one holiday party. If it saved your gift swap from chaos, I'd love it if you'd buck me.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><b>Grand Gift Auto 6</b> is an unofficial fan parody made for a family gift swap. It isn't affiliated with, endorsed by or connected to any game publisher or its games.</p>
+  <p><a class="js-repo" href="#">Source on GitHub</a> · Fonts: Anton, Barlow, Kaushan Script (SIL Open Font License)</p>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

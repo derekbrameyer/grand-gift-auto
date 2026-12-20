@@ -1,0 +1,12 @@
+/* Every font is local (no network at the party). */
+/* Pricedown isn't shipped (its license forbids it). The host's own copy: installed on this computer, or added on the setup screen. Falls back to Anton. */
+@font-face { font-family: 'Pricedown'; src: local('Pricedown Black'), local('Pricedown-Black'), local('Pricedown Bl'), local('Pricedown'), url('/fonts/display'); font-display: block; }
+@font-face { font-family: 'Anton'; src: url('/assets/fonts/Anton-Regular.ttf') format('truetype'); font-display: block; }
+@font-face { font-family: 'Kaushan Script'; src: url('/assets/fonts/KaushanScript-Regular.ttf') format('truetype'); font-display: block; }
+@font-face { font-family: 'Inter'; src: url('/assets/fonts/Inter-Variable.ttf') format('truetype'); font-weight: 100 900; font-display: block; }
+@font-face { font-family: 'Barlow Semi Condensed'; src: url('/assets/fonts/BarlowSemiCondensed-Medium.ttf') format('truetype'); font-weight: 500; font-display: block; }
+@font-face { font-family: 'Barlow Semi Condensed'; src: url('/assets/fonts/BarlowSemiCondensed-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: block; }
+@font-face { font-family: 'Barlow Semi Condensed'; src: url('/assets/fonts/BarlowSemiCondensed-Bold.ttf') format('truetype'); font-weight: 700; font-display: block; }
+@font-face { font-family: 'Barlow Semi Condensed'; src: url('/assets/fonts/BarlowSemiCondensed-ExtraBold.ttf') format('truetype'); font-weight: 800; font-display: block; }
+@font-face { font-family: 'Barlow Condensed'; src: url('/assets/fonts/BarlowCondensed-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: block; }
+@font-face { font-family: 'Barlow Condensed'; src: url('/assets/fonts/BarlowCondensed-Bold.ttf') format('truetype'); font-weight: 700; font-display: block; }

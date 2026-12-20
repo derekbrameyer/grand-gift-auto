@@ -1,0 +1,23 @@
+{
+  "name": "grand-gift-auto",
+  "version": "1.0.0",
+  "description": "Grand Gift Auto 6: White Elephant host app",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test \"src/**/*.test.js\" \"server/**/*.test.js\"",
+    "replay": "node server/index.js --replay"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.0"
+  },
+  "repository": "github:derekbrameyer/grand-gift-auto",
+  "homepage": "https://grandgiftauto.io"
+}

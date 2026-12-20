@@ -1,0 +1,29 @@
+GRAND GIFT AUTO 6: White Elephant host app
+==========================================
+
+1. Plug this laptop into the TV. Put your phone on the same Wi-Fi.
+
+2. Start it:
+   Windows:  double-click "Start GGA6 (Windows).bat"
+             (If Windows says "Windows protected your PC", click More info, then Run anyway.)
+   Mac:      double-click "Start GGA6 (Mac).command". The first time, macOS blocks it
+             because it isn't from the App Store. Click Done, then open System Settings,
+             Privacy & Security, scroll down and click "Open Anyway" next to the file.
+             (Only the first time. After that, double-click works.)
+   Linux:    run ./start.sh
+
+   Keep the black window open during the party. Closing it stops the app.
+
+3. Your browser opens the TV screen with a setup page. Move it to the TV and go full screen
+   (F11 on Windows, Ctrl+Cmd+F on Mac).
+
+4. Scan the QR code with your phone and type the PIN shown. That phone is now the remote.
+   If the phone warns "doesn't support a secure connection", tap Continue to site. That's
+   normal for an app on your home Wi-Fi.
+
+Optional: the GTA-style font (Pricedown) can't be included, but it's free for desktop use at
+https://www.dafont.com/pricedown.font . Install it on this laptop, or add the file on the
+setup page (press S to open it again).
+
+Laptop keys: Space skip, U undo, R random raid, Q show the QR, E map editor, S setup, Esc close.
+Your games are saved in the "data" folder. Keep it when you update to a newer version.
